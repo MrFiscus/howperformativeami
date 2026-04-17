@@ -66,8 +66,23 @@ export default function Callback() {
     <section className="screen screen--loading">
       <div className="noise-overlay" />
       <div className="loading-layout">
-        <div className="loading-ring">
-          <div className="loading-ring__inner">
+        <div className="loader" aria-label="Loading Spotify analysis">
+          <div className="loader-inner">
+            <div className="loader-line-wrap">
+              <div className="loader-line" />
+            </div>
+            <div className="loader-line-wrap">
+              <div className="loader-line" />
+            </div>
+            <div className="loader-line-wrap">
+              <div className="loader-line" />
+            </div>
+            <div className="loader-line-wrap">
+              <div className="loader-line" />
+            </div>
+            <div className="loader-line-wrap">
+              <div className="loader-line" />
+            </div>
             <span>SYNC</span>
           </div>
         </div>
